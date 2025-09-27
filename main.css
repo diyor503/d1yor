@@ -1,0 +1,36 @@
+.hero-item{
+  background-color: green;
+  color: #fff;
+}
+
+
+
+.hero-big-box{
+  background-color: green;
+  height: 680px;
+  width: 1250px;
+  
+}
+
+.hero-mini-box{
+  background-color: black;
+  width: 500px;
+  padding: 35px;
+  margin-left: 300px;
+}
+
+.hero-item{
+  background-color: rgb(1, 154, 115);
+  margin-top: 20px;
+  height: 150px;
+  text-align: center;
+}
+
+
+.hero-text{
+  font-size:  30px;;
+  background-color: red;
+  width: 300px;
+  margin-left: 430px;
+}
+
